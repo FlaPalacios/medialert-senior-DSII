@@ -86,7 +86,7 @@ abstract final class AlarmService {
   }
 
   static String _missedMessage(UserProfile p, DoseOccurrence d) =>
-      'MediAlert Senior: ${p.firstName} no confirmó su medicina ${d.med.name} de las ${fmtTime(d.at)}. '
+      'MediAlert Senior: ${p.firstName} no confirmó su medicina ${d.med.name} (${fmtTime(d.at)}). '
       'Por favor, comuníquese para saber cómo está.';
 
   /// Vuelve a programar todo a partir de los datos actuales.
