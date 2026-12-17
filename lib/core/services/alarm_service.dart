@@ -60,7 +60,7 @@ abstract final class AlarmService {
     // shortcut: zona horaria fija de Perú (sin horario de verano); usar flutter_timezone si se usa fuera del país.
     tz.setLocalLocation(tz.getLocation('America/Lima'));
     await _plugin.initialize(
-      settings: const InitializationSettings(android: AndroidInitializationSettings('@mipmap/ic_launcher')),
+      settings: const InitializationSettings(android: AndroidInitializationSettings('ic_notification')),
     );
   }
 

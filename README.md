@@ -4,6 +4,10 @@ Aplicación móvil Android de agenda de citas médicas y recordatorio de medicam
 
 > La aplicación no diagnostica, no receta, no cambia dosis y no reemplaza la indicación médica.
 
+Explicación completa del proyecto (pantallas, arquitectura, Firebase, alarmas, SMS): [docs/GUIA_DEL_PROYECTO.md](docs/GUIA_DEL_PROYECTO.md).
+
+Para instalarla sin cable: `flutter build apk --release` genera `build/app/outputs/flutter-apk/app-release.apk`, que se puede pasar al celular y abrir (hay que permitir "instalar apps de origen desconocido").
+
 ## Tecnología
 
 - Flutter (Android 8.0 o superior) con Riverpod.

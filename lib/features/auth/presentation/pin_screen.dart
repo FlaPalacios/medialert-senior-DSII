@@ -115,7 +115,8 @@ class _PinScreenState extends ConsumerState<PinScreen> {
                 children: [
                   Column(
                     children: [
-                      const SizedBox(height: 12),
+                      Image.asset('assets/logo.png', height: 64, excludeFromSemantics: true),
+                      const SizedBox(height: 8),
                       if (name != null && name.isNotEmpty) Text('Hola, $name', style: t.headlineSmall),
                       const SizedBox(height: 8),
                       Text(title, style: t.titleLarge, textAlign: TextAlign.center),

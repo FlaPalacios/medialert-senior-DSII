@@ -30,7 +30,7 @@ class WelcomeScreen extends StatelessWidget {
           children: [
             Row(
               children: [
-                const IconBox(Icons.medication_rounded, size: 64),
+                Image.asset('assets/logo.png', width: 76, semanticLabel: 'Logo de MediAlert Senior'),
                 const SizedBox(width: 14),
                 Expanded(child: Text('MediAlert Senior', style: t.headlineSmall)),
               ],
